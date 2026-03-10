@@ -25,6 +25,9 @@ try:
     print("\nData types:")
     print(df.dtypes)
     
+    # Display all columns (if needed)
+    # pd.set_option('display.max_columns', None)
+    
     # Display basic statistics
     print("\nBasic statistics:")
     print(df.describe())
